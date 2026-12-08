@@ -2,8 +2,7 @@
 
 - **Release date:** 08/12/2026
 - **Repository:** https://github.com/DIPS-Tools/RepuLink/
-- **Release/tag:** No published release or version tag identified. [GitHub Releases](https://github.com/DIPS-Tools/RepuLink/releases)
-- **Release owner/contact:** DIPS-Tools / RepuLink project maintainers. Contact through [GitHub repository](https://github.com/DIPS-Tools/RepuLink/issues).
+- **Release owner/contact:** [Wenbo Wu](https://github.com/hiwwb). Contact through [GitHub repository](https://github.com/DIPS-Tools/RepuLink/issues).
 - **Previous version:** [V1.0](https://github.com/DIPS-Tools/RepuLink/commit/543040f37e5b66041c2325af2fca34e3879396f1)
 - **Status:** stable
 
