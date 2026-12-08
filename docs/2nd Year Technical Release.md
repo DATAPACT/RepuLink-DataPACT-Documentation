@@ -1,4 +1,4 @@
-# RepuLink-Tool — Unreleased (main branch snapshot)
+# RepuLink-Tool V2.0
 
 - **Release date:** 08/12/2026
 - **Repository:** https://github.com/DIPS-Tools/RepuLink/
